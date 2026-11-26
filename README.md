@@ -66,7 +66,7 @@ The one-page [stakeholder brief](docs/stakeholder_brief.pdf) summarises this for
 Open the **[live dashboard](https://michaelbacus-lab.github.io/dep-data-engineering-open-track/)**. It has five KPI cards, quarterly trends, segment views, an interactive hotspot section (region and province filters, concentration map, outlier scatter, project IDs you can flag and copy) and the review shortlist. The layout plan is in [`docs/dashboard_wireframe.md`](docs/dashboard_wireframe.md).
 
 It is one self-contained file, [`dashboard/index.html`](dashboard/index.html), deployed by `.github/workflows/pages.yml` whenever `dashboard/` changes on `main`.
-or [Watch the video presentation](https://www.youtube.com/watch?v=_BFeOdDvkb8)
+or [Watch the video presentation](https://www.youtube.com/watch?v=_MHb9GPIrBHo)
 ## How To Run
 
 ```bash
