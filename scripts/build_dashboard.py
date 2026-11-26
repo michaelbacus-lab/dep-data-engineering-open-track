@@ -26,7 +26,7 @@ def build_data() -> dict:
     prov = prov.merge(coords, on="province")
     regions = list(d.region.value_counts().index)
     pidx = {p: i for i, p in enumerate(prov.province)}
-    P = [[r.province, regions.index(r.region), int(r.projects), round(r.cost / 1e9, 2), round(r.top1_share, 3), round(r.top3_share, 3),
+    P = [[r.province, regions.index(r.region), int(r.projects), round(r.cost / 1e9, 4), round(r.top1_share, 4), round(r.top3_share, 4),
           int(r.contractors), int(round(r.outlier_rate * r.projects)), round(r.lat, 2), round(r.lon, 2)] for r in prov.itertuples()]
     o = d[d.is_high_cost_outlier == 1]
     O = [[str(r.project_id), pidx[r.province], round(getattr(r, COST) / 1e6, 1), round(r.cost_zscore_regional, 1)] for r in o.itertuples()]
